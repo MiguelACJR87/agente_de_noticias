@@ -134,7 +134,7 @@ https://api.telegram.org/bo/getUpdates
   "message": {
     "chat": {
       "id": ,
-      "first_name": "Miguel",
+      "first_name": "fulano",
       "type": "private"
     }
   }
