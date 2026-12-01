@@ -124,7 +124,7 @@ Note que o `bot` faz parte da URL e cola direto no token, sem espaço nem
 barra. Fica assim:
 
 ```
-https://api.telegram.org/bot7891234567:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw/getUpdates
+https://api.telegram.org/bo/getUpdates
 ```
 
 **4.** Você vai ver um JSON. Procure pelo trecho `"chat"`:
@@ -133,7 +133,7 @@ https://api.telegram.org/bot7891234567:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw/getUpd
 {
   "message": {
     "chat": {
-      "id": 936478817,
+      "id": ,
       "first_name": "Miguel",
       "type": "private"
     }
