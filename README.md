@@ -91,7 +91,6 @@ parecida com esta:
 
 ```
 Use this token to access the HTTP API:
-7891234567:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw
 ```
 
 Esse é o seu `TELEGRAM_BOT_TOKEN`. Copie inteiro, **incluindo os dois pontos**
